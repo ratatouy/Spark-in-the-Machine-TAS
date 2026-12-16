@@ -1,4 +1,4 @@
-RecordCount: 8849
+RecordCount: 9145
 
 console load factory/BZFR/factory -4872.497068 -10528.303874
    1
@@ -423,8 +423,7 @@ EndRepeat
    8,L
    4,L,J
    1,J
-   1,L
-   4,L
+   5,L
   11,L,J,G
    5,L
    2,L,J
@@ -539,30 +538,38 @@ EndRepeat
    1,R,J
    7,R
   17,R,K
-  19,R,X
-   3
-   2,R,J,G
-   3,L,J
-   7,R,J
+   6,R,J
+  15,R,Z
+   1,R,G
+   4,J
+   4,L,J
+   1,K
+   4,R,J,G
+   1,L,J
+   1,R,J
+   2,J
    1,K,G
-   4,R,K
-   4,K
-   2,R,K
+   1,L,K
+   1,R,K
    1,J,G
    3,L,J
    7,R,J
-   1,L,J
+   1,L
    1,R,K,G
 repeat 5
    1,L,K
    1,K
 endrepeat
-   2,L,K
-   1,R,K
-  13,J,G
-   3,R,J
-  27,R,U,X
+   1,L,K
+   1,L
+   1,R
+  12,J,G
    1
+   1,R
+   1,R,K,G
+  15,R,U,X
+  11,R
+   2
    4,C
    5,R,J
    3,L,J
@@ -582,18 +589,16 @@ endrepeat
   15,R,D,C
    1,R
   15,D,X
-   6
+  13
    4,L
-   4
+   1,L,J
    3,L
-   1
-   3,L,J
   15,R,Z
    1,G
    1,R
-   2,K,G
+   2,J,G
    9,R,D,X
-   5,R,K,G
+   4,R,J,G
    4,R
    7
    1,R
@@ -839,4 +844,4 @@ endrepeat
 
 AnalogueMode Ignore
 #Time
-MidwayChapterTime: 1:37.274(5722)
+MidwayChapterTime: 1:37.189(5717)
