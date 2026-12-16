@@ -1,7 +1,7 @@
 # SparkInTheMachine
 # https://gamebanana.com/mods/704652
 
-RecordCount: 5277
+RecordCount: 5392
 
 console load factory/BZFR/factory 2935.521791 -9472
    1
@@ -258,9 +258,7 @@ EndRepeat
    1,L
   14,L,Z
    1,L,J
-   6,L
-   1,L,J
-   6,L,D,X
+  12,L,D,X
    1,L,J
    7,L
    6,L,D,J
@@ -482,6 +480,7 @@ EndRepeat
   10,L,U,Z,G
    1,R,J,G
    1,L,J,G
+
   21,L,G
   15,L,U,Z,G
    1,R,J,G
@@ -573,4 +572,4 @@ EndRepeat
    6
 
 #Time
-MidwayChapterTime: 1:05.076(3828)
+MidwayChapterTime: 1:05.059(3827)
