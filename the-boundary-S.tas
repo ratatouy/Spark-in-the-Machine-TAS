@@ -1,7 +1,7 @@
 # SparkInTheMachine
 # https://gamebanana.com/mods/704652
 
-RecordCount: 259
+RecordCount: 390
 
 console load factory/BZFR/factory
    1
@@ -29,51 +29,41 @@ EndStunPause
 Read,the-boundary,endstun_a-03,spinner-a04
 
 #spinner-a04
-   1
+   2
 #spinner-a04-end
 
 Read,the-boundary,spinner-a04-end,the-boundary-S0
 
 #the-boundary-S0
 #lvl_a-03-out
-   6,R,Z
+   7,R,X
    3,R,J
   40
 
 #lvl_a-04-out (0)
-   5,R,J
-   1,J
-   1,R,K,G
-   5,K
+  14,R,J
   14,U,X
    1,L
    1,J,G
-   1,L,J
    1,R,J
-   1,L,J
-  13,L,K,G
-   1,L,J,G
-   2,L
-   1
-   4,L
-   5,L,K
-   1,K
+  11,L,K,G
+   6,L
+   1,L,N
+   3,L,J
   14,L,D,X
    1,L,J
+   7,L,D,X
   40
 
 #lvl_a-04a-out
-   8,L,D,X
-   1,L,K
-   3,L
-   1,L,K
-   3,L
-  11,L,J
-  14,L,U,X
+   1,L
+  19,L,D,J
+  12,L,U,X
    3,L
   10,L,U,Z
    1,R,K,G
-   7,R,J,G
+   3,R,J,G
+   4,L,J
    1
   15,L,X
   19,R,C
@@ -228,4 +218,4 @@ Read,the-boundary,the-boundary-S1,the-boundary-S2
 Read,the-boundary,the-boundary-S3,Time
 
 #Time
-MidwayChapterTime: 1:03.546(3738)
+MidwayChapterTime: 1:03.444(3732)
